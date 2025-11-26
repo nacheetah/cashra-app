@@ -1,0 +1,28 @@
+button {
+  cursor: pointer;
+}
+
+button.selected {
+  cursor: not-allowed;
+}
+
+button.selected.busy {
+  cursor: not-allowed;
+  background: #d6d600;
+}
+
+button.selected.available {
+  cursor: not-allowed;
+  background: #03d103;
+}
+
+button.selected.offline {
+  cursor: not-allowed;
+  background: red;
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

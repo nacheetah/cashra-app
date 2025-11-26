@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.main-section {
+  max-width: 1280px;
+  width: 100%;
+}
+
+header {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+header > div {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.selector-container {
+  width: 100%;
+}
+
+.table-container {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  width: 20%;
+  padding: 8px;
+}
+
+thead {
+  border-bottom: 1px solid #fff;
+}
+
+th {
+  text-align: left;
+  padding: 10px 0;
+}
+
+td {
+  padding: 8px 0;
+}
+
+.return-time {
+  font-size: 12px;
+  color: #777777;
+}
